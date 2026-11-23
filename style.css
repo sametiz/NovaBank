@@ -1,0 +1,125 @@
+/* padding iç ,margin dış boşluğu , border-radius köşelerin yuvarlığı,box shadow gölge     */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #1e293b;
+}
+
+header {
+    background-color: #14213d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    color: #cbd5e1;
+}
+
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px; 
+    margin-bottom: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+h2 {
+    font-size: 20px;
+    margin-top: 0;
+}
+
+#balance {
+    font-size: 36px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 24px;
+    margin-right: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+#withdrawBtn {
+    background-color: #475569;
+}
+
+#withdrawBtn:hover {
+    background-color: #334155;
+}
+
+#transactionList {
+    list-style: none;
+    padding: 0;
+}
+
+#transactionList li {
+    padding: 15px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+#transactionList li:last-child {
+    border-bottom: none;
+}
+
+@media (max-width: 600px) {
+    main {
+        margin: 20px auto;
+    }
+
+    #balance {
+        font-size: 28px;
+    }
+
+    button {
+        margin-bottom: 10px;
+    }
+}
+#amountInput {
+    display: block;
+    width: 100%;
+    max-width: 300px;
+    padding: 12px;
+    margin: 12px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+#transactionFilter {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+}
+
+#message {
+    margin-top: 15px;
+    font-weight: bold;
+}
