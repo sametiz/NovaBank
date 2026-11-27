@@ -1,0 +1,23 @@
+{
+    "account": {
+        "accountNumber": "PL123456789",
+        "owner": "Samet",
+        "currency": "PLN",
+        "balance": 12450,
+        "accountType": "Current Account"
+    },
+    "transactions": [
+        {
+            "id": 1,
+            "type": "Salary",
+            "amount": 5000,
+            "date": "2026-11-20"
+        },
+        {
+            "id": 2,
+            "type": "Shopping",
+            "amount": -250,
+            "date": "2026-11-21"
+        }
+    ]
+}
